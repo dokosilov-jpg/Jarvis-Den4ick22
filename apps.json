@@ -1,0 +1,42 @@
+{
+  "пора играть": {
+    "type": "app",
+    "reply": "Запускаю, сэр.",
+    "path": "D:/Games/Factorio_2.0.72/bin/x64/factorio.exe"
+  },
+  "вперёд": {
+    "type": "media",
+    "key": "right",
+    "reply": "Перематываю вперёд."
+  },
+  "назад": {
+    "type": "media",
+    "key": "left",
+    "reply": "Перематываю назад."
+  },
+  "стоп": {
+    "type": "media",
+    "key": "space",
+    "reply": "Пауза."
+  },
+  "запуск": {
+    "type": "media",
+    "key": "space",
+    "reply": "Продолжаю."
+  },
+  "ютуб": {
+    "type": "app",
+    "reply": "Выполняю",
+    "path": "https://www.youtube.com"
+  },
+  "пора покупать": {
+    "type": "url",
+    "reply": "Выполняю.",
+    "url": "https://ggsel.net"
+  },
+  "пиратство": {
+    "type": "url",
+    "reply": "Выполняю.",
+    "url": "https://freetp.org"
+  }
+}
